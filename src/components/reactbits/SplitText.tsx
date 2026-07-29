@@ -1,7 +1,7 @@
 'use client';
 
 import React from 'react';
-import { motion } from 'framer-motion';
+import { motion, Variants } from 'framer-motion';
 
 interface SplitTextProps {
   text: string;
@@ -12,7 +12,7 @@ interface SplitTextProps {
 export const SplitText: React.FC<SplitTextProps> = ({ text, className = '', delay = 0 }) => {
   const letters = Array.from(text);
 
-  const container = {
+  const container: Variants = {
     hidden: { opacity: 0 },
     visible: (i = 1) => ({
       opacity: 1,
@@ -20,12 +20,12 @@ export const SplitText: React.FC<SplitTextProps> = ({ text, className = '', dela
     }),
   };
 
-  const child = {
+  const child: Variants = {
     visible: {
       opacity: 1,
       y: 0,
       transition: {
-        type: 'spring',
+        type: 'spring' as const,
         damping: 12,
         stiffness: 100,
       },
@@ -34,7 +34,7 @@ export const SplitText: React.FC<SplitTextProps> = ({ text, className = '', dela
       opacity: 0,
       y: 40,
       transition: {
-        type: 'spring',
+        type: 'spring' as const,
         damping: 12,
         stiffness: 100,
       },
