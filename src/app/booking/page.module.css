@@ -1,0 +1,498 @@
+/* LUXURY VIP RESERVATION PAGE CSS */
+.bookingPage {
+  padding-top: 90px;
+  min-height: 100vh;
+  background-color: #050505;
+  color: #ffffff;
+}
+
+.hero {
+  text-align: center;
+  padding: 5rem 1.5rem 3rem;
+  background: radial-gradient(circle at 50% 0%, rgba(222, 173, 104, 0.15) 0%, rgba(5, 5, 5, 1) 75%);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.heroBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(222, 173, 104, 0.1);
+  border: 1px solid rgba(222, 173, 104, 0.3);
+  color: var(--primary);
+  padding: 0.4rem 1.25rem;
+  border-radius: 30px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 1.25rem;
+}
+
+.title {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 800;
+  margin-bottom: 1rem;
+  color: #ffffff;
+  letter-spacing: -1.5px;
+}
+
+.titleHighlight {
+  background: linear-gradient(135deg, #ffffff 0%, #dead68 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.subtitle {
+  font-size: 1.1rem;
+  color: rgba(255, 255, 255, 0.75);
+  max-width: 650px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* STEP PROGRESS BAR */
+.stepperContainer {
+  max-width: 1200px;
+  margin: 2.5rem auto 0;
+  padding: 0 1.5rem;
+}
+
+.stepperRow {
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.stepperTrack {
+  position: absolute;
+  top: 20px;
+  left: 50px;
+  right: 50px;
+  height: 2px;
+  background: rgba(255, 255, 255, 0.1);
+  z-index: 1;
+}
+
+.stepperProgress {
+  height: 100%;
+  background: linear-gradient(90deg, var(--primary) 0%, #e5b97c 100%);
+  transition: width 0.4s ease;
+}
+
+.stepItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  position: relative;
+  z-index: 2;
+  cursor: pointer;
+}
+
+.stepNumber {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #111317;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  color: rgba(255, 255, 255, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+}
+
+.stepItem.active .stepNumber {
+  background: var(--primary);
+  color: #000000;
+  border-color: var(--primary);
+  box-shadow: 0 0 20px rgba(222, 173, 104, 0.5);
+}
+
+.stepItem.completed .stepNumber {
+  background: #121418;
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+.stepLabel {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.stepItem.active .stepLabel {
+  color: var(--primary);
+}
+
+/* MAIN CONTENT LAYOUT */
+.content {
+  max-width: 1250px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem 6rem;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2.5rem;
+}
+
+@media (min-width: 992px) {
+  .content {
+    grid-template-columns: 1.5fr 1fr;
+    align-items: flex-start;
+  }
+}
+
+/* FORM CONTAINER */
+.formSection {
+  background: rgba(18, 20, 24, 0.95);
+  border: 1.5px solid rgba(222, 173, 104, 0.3);
+  border-radius: 28px;
+  padding: 2.5rem;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.8);
+}
+
+.sectionHeading {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+
+@media (min-width: 600px) {
+  .formGrid2 {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.label {
+  font-size: 0.85rem;
+  color: var(--primary);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+}
+
+.select, .input, .textarea {
+  width: 100%;
+  padding: 0.95rem 1.1rem;
+  background: #090a0c;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  color: #ffffff;
+  border-radius: 14px;
+  font-size: 0.98rem;
+  transition: all 0.25s ease;
+  outline: none;
+}
+
+.select:focus, .input:focus, .textarea:focus {
+  border-color: var(--primary);
+  background: #0f1115;
+  box-shadow: 0 0 15px rgba(222, 173, 104, 0.25);
+}
+
+/* COUNTER CONTROL BOX */
+.counterBox {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background: #090a0c;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  padding: 0.6rem 1rem;
+  border-radius: 14px;
+}
+
+.counterBtn {
+  background: rgba(222, 173, 104, 0.2);
+  border: 1px solid var(--primary);
+  color: var(--primary);
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.counterBtn:hover:not(:disabled) {
+  background: var(--primary);
+  color: #000;
+}
+
+.counterBtn:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.counterInput {
+  background: transparent;
+  border: none;
+  color: #ffffff;
+  font-size: 1.2rem;
+  font-weight: 700;
+  width: 50px;
+  text-align: center;
+}
+
+/* ADDONS / CHECKBOX CARDS */
+.addonCard {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #090a0c;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 1rem 1.25rem;
+  border-radius: 16px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.addonCard:hover, .addonCard.selected {
+  border-color: var(--primary);
+  background: rgba(222, 173, 104, 0.08);
+}
+
+.checkbox {
+  width: 20px;
+  height: 20px;
+  accent-color: var(--primary);
+  cursor: pointer;
+}
+
+/* BUTTON CONTROLS */
+.btnRow {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.btnSecondary {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  color: #ffffff;
+  font-weight: 700;
+  padding: 0.95rem 1.75rem;
+  border-radius: 14px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.btnSecondary:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.btnPrimary {
+  background: linear-gradient(135deg, #dead68 0%, #c4964f 100%);
+  color: #000000;
+  font-weight: 800;
+  padding: 0.95rem 2rem;
+  border-radius: 14px;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: all 0.25s ease;
+  box-shadow: 0 8px 20px rgba(222, 173, 104, 0.35);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.btnPrimary:hover {
+  background: linear-gradient(135deg, #e5b97c 0%, #dead68 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 25px rgba(222, 173, 104, 0.5);
+}
+
+/* SIDEBAR SUMMARY BOX */
+.sidebarSummary {
+  position: sticky;
+  top: 100px;
+  background: rgba(18, 20, 24, 0.95);
+  border: 1.5px solid rgba(222, 173, 104, 0.3);
+  border-radius: 28px;
+  padding: 2rem;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.8);
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.summaryHeader {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #ffffff;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.summaryRow {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.92rem;
+}
+
+.summaryLabel {
+  color: rgba(255, 255, 255, 0.65);
+}
+
+.summaryVal {
+  color: #ffffff;
+  font-weight: 600;
+  text-align: right;
+}
+
+.priceCard {
+  background: rgba(222, 173, 104, 0.1);
+  border: 1px solid rgba(222, 173, 104, 0.3);
+  padding: 1.25rem;
+  border-radius: 18px;
+  text-align: center;
+  margin-top: 0.5rem;
+}
+
+.totalPrice {
+  font-size: 2.75rem;
+  font-weight: 800;
+  color: var(--primary);
+  line-height: 1;
+}
+
+.eurPrice {
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.7);
+  margin-top: 4px;
+}
+
+.perksList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.perkItem {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.82rem;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.perkIcon {
+  color: var(--primary);
+  flex-shrink: 0;
+}
+
+/* SUCCESS MODAL */
+.modalBackdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.85);
+  backdrop-filter: blur(15px);
+  z-index: 999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+}
+
+.modalBox {
+  background: #121418;
+  border: 2px solid var(--primary);
+  border-radius: 28px;
+  max-width: 550px;
+  width: 100%;
+  padding: 2.5rem;
+  text-align: center;
+  box-shadow: 0 30px 70px rgba(0,0,0,0.9), 0 0 40px rgba(222, 173, 104, 0.3);
+  animation: popIn 0.3s ease-out;
+}
+
+@keyframes popIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+.modalIcon {
+  width: 70px;
+  height: 70px;
+  background: rgba(222, 173, 104, 0.15);
+  border: 2px solid var(--primary);
+  color: var(--primary);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1.5rem;
+}
+
+.modalTitle {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #ffffff;
+  margin-bottom: 0.5rem;
+}
+
+.refCode {
+  display: inline-block;
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--primary);
+  padding: 0.4rem 1rem;
+  border-radius: 12px;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+}
+
+.whatsappModalBtn {
+  width: 100%;
+  background: #25D366;
+  color: #ffffff;
+  font-weight: 800;
+  padding: 1rem;
+  border-radius: 14px;
+  border: none;
+  font-size: 1.05rem;
+  cursor: pointer;
+  margin-bottom: 0.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  transition: all 0.25s ease;
+}
+
+.whatsappModalBtn:hover {
+  background: #20ba5a;
+  transform: translateY(-2px);
+}

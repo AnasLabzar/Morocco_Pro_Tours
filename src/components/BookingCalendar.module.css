@@ -1,0 +1,28 @@
+.calendarContainer {
+  background: #111;
+  border-radius: 12px;
+  padding: 1.5rem;
+  border: 1px solid rgba(255,255,255,0.1);
+  color: #fff;
+  display: inline-block;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+/* Base override for react-day-picker */
+:global(.rdp-root) {
+  --rdp-accent-color: var(--primary);
+  --rdp-background-color: rgba(222, 173, 104, 0.2);
+  --rdp-day_button-border-radius: 6px;
+  --rdp-selected-color: #000;
+  --rdp-hover-color: rgba(255,255,255,0.1);
+}
+
+:global(.rdp-day_selected) {
+  background-color: var(--rdp-accent-color);
+  color: var(--rdp-selected-color);
+  font-weight: 600;
+}
+
+:global(.rdp-day_button:hover:not([disabled]):not(.rdp-day_selected)) {
+  background-color: var(--rdp-hover-color);
+}

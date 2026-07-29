@@ -1,0 +1,195 @@
+.contactPage {
+  padding-top: 90px;
+  min-height: 100vh;
+  background-color: #050505;
+  color: #ffffff;
+}
+
+.hero {
+  text-align: center;
+  padding: 5rem 1.5rem 3rem;
+  background: radial-gradient(circle at 50% 0%, rgba(222, 173, 104, 0.15) 0%, rgba(5, 5, 5, 1) 75%);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.title {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 800;
+  margin-bottom: 1rem;
+  color: #ffffff;
+  letter-spacing: -1.5px;
+}
+
+.titleHighlight {
+  background: linear-gradient(135deg, #ffffff 0%, #dead68 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.subtitle {
+  font-size: 1.1rem;
+  color: rgba(255, 255, 255, 0.75);
+  max-width: 650px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+.content {
+  max-width: 1150px;
+  margin: 0 auto;
+  padding: 4rem 1.5rem 6rem;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 3rem;
+}
+
+@media (min-width: 850px) {
+  .content {
+    grid-template-columns: 1fr 1.3fr;
+  }
+}
+
+.infoCard {
+  background: rgba(18, 20, 24, 0.95);
+  border: 1.5px solid rgba(222, 173, 104, 0.3);
+  border-radius: 28px;
+  padding: 2.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.7);
+}
+
+.infoGroup {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.25rem;
+}
+
+.infoIcon {
+  width: 50px;
+  height: 50px;
+  background: rgba(222, 173, 104, 0.12);
+  border: 1px solid var(--primary);
+  color: var(--primary);
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.infoLabel {
+  font-size: 0.8rem;
+  color: rgba(255, 255, 255, 0.6);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: 700;
+  margin-bottom: 2px;
+}
+
+.infoVal {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.whatsappBtn {
+  background: #25D366;
+  color: #ffffff;
+  font-weight: 800;
+  padding: 1rem;
+  border-radius: 16px;
+  border: none;
+  font-size: 1rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  transition: all 0.25s ease;
+  margin-top: auto;
+}
+
+.whatsappBtn:hover {
+  background: #20ba5a;
+  transform: translateY(-2px);
+}
+
+.formCard {
+  background: rgba(18, 20, 24, 0.95);
+  border: 1.5px solid rgba(255, 255, 255, 0.08);
+  border-radius: 28px;
+  padding: 2.5rem;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.7);
+}
+
+.formTitle {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 1.5rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.formGrid {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.label {
+  font-size: 0.82rem;
+  color: var(--primary);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+}
+
+.input, .textarea {
+  width: 100%;
+  padding: 0.95rem 1.1rem;
+  background: #090a0c;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  color: #ffffff;
+  border-radius: 14px;
+  font-size: 0.98rem;
+  outline: none;
+  transition: all 0.25s ease;
+}
+
+.input:focus, .textarea:focus {
+  border-color: var(--primary);
+  background: #0f1115;
+}
+
+.submitBtn {
+  background: linear-gradient(135deg, #dead68 0%, #c4964f 100%);
+  color: #000000;
+  font-weight: 800;
+  padding: 1rem;
+  border-radius: 14px;
+  border: none;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.submitBtn:hover {
+  background: linear-gradient(135deg, #e5b97c 0%, #dead68 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(222, 173, 104, 0.4);
+}
